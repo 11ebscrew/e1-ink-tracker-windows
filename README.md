@@ -66,4 +66,3 @@ receipt timestamps and live status observation. Its
 [Unlicense](E1-Ink-Tracker-Windows/LICENSE-eufy-ink.txt) is included.
 
 This is an independent community project, not an official Eufy or Anker product.
-

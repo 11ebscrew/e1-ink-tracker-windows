@@ -1,0 +1,11 @@
+upstream/
+**/.venv/
+**/__pycache__/
+*.zip
+*.log
+.env
+.env.*
+*.pem
+*.key
+*ledger*.json
+.e1-ink-tracker.json
