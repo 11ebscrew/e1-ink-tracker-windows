@@ -3,9 +3,13 @@
 A local dashboard for eufyMake E1 printers: ink levels, cleaning supplies,
 refill markers, multiple printers, and active printer errors.
 
+Based on **Alek's original E1 Ink Tracker for Mac**, with printer communication
+provided by [masto/eufy-ink](https://github.com/masto/eufy-ink). This version
+adapts that work for Windows and adds multiple-printer selection and active errors.
+
 ## Download and run
 
-Download **E1-Ink-Tracker-Windows.zip** from this repository's Releases page,
+Download [**E1-Ink-Tracker-Windows.zip**](https://github.com/11ebscrew/e1-ink-tracker-windows/releases/latest/download/E1-Ink-Tracker-Windows.zip) from the [Releases page](https://github.com/11ebscrew/e1-ink-tracker-windows/releases/latest),
 extract it, and double-click **Start Tracker.cmd** inside the extracted folder.
 
 Requirements:
@@ -41,6 +45,17 @@ History is saved in `%USERPROFILE%\.e1-ink-tracker.json`. Do not upload this
 history, Studio profiles, account configuration, or raw printer captures when
 reporting a problem.
 
+## Compatibility
+
+This is an unofficial community tool. Changes to Eufy/Anker firmware,
+eufyMake Studio, cloud services, authentication, or the printer's message format
+may cause readings to become unavailable or incorrect, or stop the tracker from
+working entirely. Continued compatibility is not guaranteed.
+
+If readings look wrong or stop updating, check eufyMake Studio and the printer
+before relying on them. The tracker does not replace the printer's own warnings
+or maintenance instructions.
+
 ## Development
 
 ```powershell
@@ -66,3 +81,4 @@ receipt timestamps and live status observation. Its
 [Unlicense](E1-Ink-Tracker-Windows/LICENSE-eufy-ink.txt) is included.
 
 This is an independent community project, not an official Eufy or Anker product.
+
